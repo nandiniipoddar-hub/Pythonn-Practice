@@ -1,20 +1,17 @@
-# Python Inheritance Practice
+# Python Practice
 
-A collection of 7 Python practice problems focused on inheritance in object-oriented programming (OOP).
+This repository contains my Python practice programs, covering different concepts that I have learned so far.
 
-## Files
-- 01_problem.py
-- 02_problem.py
-- 03_problem.py
-- 04_problem.py
-- 05_problem.py
-- 06_problem.py
-- 07.problem.py
+## Topics Covered
+- Python Basics
+- Conditional Statements
+- Loops
+- Functions
+- Object-Oriented Programming (OOP)
+- Inheritance
 
-## How to Run
-1. Download the repository.
-2. Open any problem file in VS Code.
-3. Run the file using Python.
+## Purpose
+The purpose of this repository is to improve my Python programming skills and problem-solving abilities through regular practice.
 
-## Author
-Nandini Poddar
+## Learning Journey
+I will continue adding new programs and projects as I learn more about Python.
