@@ -1,0 +1,5 @@
+name=input("Enter your name: ")
+age=int(input("Enter your age: "))
+phonenumber=int(input("Enter your phone number: "))
+s=print("the name of the student is {0} , his marks are {1} and phone number is {2}".format(name,age,phonenumber))
+print(s)
